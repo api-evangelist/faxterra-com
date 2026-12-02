@@ -64,5 +64,153 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FaxTerra is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://faxterra.com
+FaxTerra provides an online fax service that enables users to send and receive faxes instantly through web, mobile apps, or API integrations. The platform offers 10 free pages per month, with paid plans starting at $4.99 per month, and includes features such as no ads, no watermarks, and no need for a physical fax machine. It supports AI assistants and software applications to automate fax workflows, catering to businesses and individuals seeking reliable digital fax solutions.
+
+**Areas:** Company · Fax · OnlineFax · API · Communication
+
+## FaxTerra on APIs.io
+
+Everything profiled for FaxTerra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/faxterra-com/](https://apis.io/providers/faxterra-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [FaxTerra Account API](https://apis.io/apis/faxterra-com/faxterra-com-account-api/) — An owner or admin creates an API key in Settings, under Developer tools, for the account’s own software. It is shown once, acts in that account as the…
+- [FaxTerra Billing API](https://apis.io/apis/faxterra-com/faxterra-com-billing-api/) — Buy pages, a plan or the one-time number.
+- [FaxTerra Faxes API](https://apis.io/apis/faxterra-com/faxterra-com-faxes-api/) — Send, quote and follow faxes sent from the account.
+- [FaxTerra Meta API](https://apis.io/apis/faxterra-com/faxterra-com-meta-api/) — The guide, this document and the price list.
+- [FaxTerra Numbers API](https://apis.io/apis/faxterra-com/faxterra-com-numbers-api/) — FaxTerra’s directory of verified fax numbers, and the account’s address book.
+- [FaxTerra Received faxes API](https://apis.io/apis/faxterra-com/faxterra-com-received-faxes-api/) — Faxes the account’s numbers received.
+- [FaxTerra Sign In API](https://apis.io/apis/faxterra-com/faxterra-com-sign-in-api/) — A person signs in with an emailed code, accepting the Terms. An API key (below) needs no sign-in.
+- [FaxTerra Uploads API](https://apis.io/apis/faxterra-com/faxterra-com-uploads-api/) — Upload a document, then finalize it before sending.
+- [FaxTerra Webhooks API](https://apis.io/apis/faxterra-com/faxterra-com-webhooks-api/) — An owner or admin adds an https endpoint in Settings, under Developer tools, and chooses its events; each is a POST of a WebhookEvent. It is signed:…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Faxterra Com Webhooks](https://apis.io/asyncapis/faxterra-com/faxterra-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [FaxTerra Agentic Access](https://apis.io/agentic-access/faxterra-com/faxterra-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/faxterra-com/faxterra-com-account/)
+- [Contact](https://apis.io/schemas/faxterra-com/faxterra-com-contact/)
+- [DirectoryLine](https://apis.io/schemas/faxterra-com/faxterra-com-directory-line/)
+- [Fax](https://apis.io/schemas/faxterra-com/faxterra-com-fax/)
+- [Pricing](https://apis.io/schemas/faxterra-com/faxterra-com-pricing/)
+- [ReceivedFax](https://apis.io/schemas/faxterra-com/faxterra-com-received-fax/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Faxterra Com Context](https://apis.io/jsonld/faxterra-com/faxterra-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [FaxTerra API Rules](https://apis.io/rules/faxterra-com/faxterra-com-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [FaxTerra Authentication](https://apis.io/security/faxterra-com/faxterra-com-authentication/)
+- [FaxTerra Domain Security](https://apis.io/security/faxterra-com/faxterra-com-domain-security/)
+- [FaxTerra Trust Center](https://apis.io/security/faxterra-com/faxterra-com-trust-center/)
+- [FaxTerra Vulnerability Disclosure](https://apis.io/security/faxterra-com/faxterra-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [FaxTerra Plans Pricing](https://apis.io/plans/faxterra-com/faxterra-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://faxterra.com)
+- [Documentation](https://faxterra.com/developers)
+- [Getting started](https://faxterra.com/developers/quickstart)
+- [API reference](https://faxterra.com/developers/reference)
+- [Pricing](https://faxterra.com/pricing)
+- [Support](https://faxterra.com/help)
+- [Changelog](https://faxterra.com/changelog)
+- [Security](https://faxterra.com/security)
+- [Compliance](https://faxterra.com/trust)
+- [Terms of service](https://faxterra.com/terms)
+- [Privacy policy](https://faxterra.com/privacy)
+- [Status](https://faxterra.com/uptime)
+
+## API Evangelist rating
+
+**Kin Score 68.7** — exemplar · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 68.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 45.2 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 71.9 |
+
+**Agent readiness 69.8** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/faxterra-com/](https://apis.io/providers/faxterra-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for FaxTerra: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/faxterra-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
